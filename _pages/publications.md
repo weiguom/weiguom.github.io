@@ -13,13 +13,13 @@ author_profile: true
 
 48\. A. Nelson, W. Guo, and P. Guthrey, “[A Local Macroscopic Conservative Low-Rank Discontinuous Galerkin Method for the Vlasov-Poisson Equation with Dougherty-Fokker-Planck Collisions](https://arxiv.org/abs/2607.19264)”, arXiv:2607.19264 (2026).
 
-47\. Y. Liu, W. Guo, Y. Jiang, and Z. Sun, “[A limiter-based approach to construct high-order fully-discrete entropy stable explicit DG schemes for hyperbolic conservation laws](https://arxiv.org/abs/2603.27478)”, arXiv:2603.27478 (2026).
+47\. Y. Liu, W. Guo, Y. Jiang, and Z. Sun, “[A limiter-based approach to construct high-order fully-discrete entropy stable explicit DG schemes for hyperbolic conservation laws](https://arxiv.org/abs/2603.27478)”, accepted by *Mathematics of Computation* (2026).
 
-46\. Y. Chen, Y. Chen, W. Guo, and X. Zhong, “[Unlearning Noise in PINNs: A Selective Pruning Framework for PDE Inverse Problems](https://arxiv.org/abs/2602.19967)”, arXiv:2602.19967 (2026).
+46\. Y. Chen, Y. Chen, W. Guo, and X. Zhong, “[P-PINN: A Selective Pruning Framework for PINNs in Noisy PDE Inverse Problems](https://arxiv.org/abs/2602.19967)”, accepted by *SIAM Journal on Scientific Computing* (2026).
 
-45\. Y. Liu, W. Guo, Y. Jiang, and M. Zhang, “[Structure-preserving nodal DG method for Euler equations with gravity II: general equilibrium states](https://arxiv.org/abs/2507.21948)”, arXiv:2507.21948 (2025).
+45\. Y. Liu, W. Guo, Y. Jiang, and M. Zhang, “[Structure-preserving nodal DG method for Euler equations with gravity II: general equilibrium states](https://arxiv.org/abs/2507.21948)”, *Journal of Scientific Computing*, 108(1) (2026).
 
-44\. S. L. Heenatigala and W. Guo, “A Local Macroscopic Conservative (LoMaC) low rank tensor method for the Vlasov–Maxwell system”, preprint.
+44\. S. L. Heenatigala and W. Guo, “[A Local Macroscopic Conservative (LoMaC) low rank tensor method for the Vlasov–Maxwell system](https://www.aimsciences.org/article/doi/10.3934/acse.2026014)”, *Advances in Computational Science and Engineering* (2026).
 
 43\. W. Guo, “[A sparse grid discontinuous Galerkin method for the high-dimensional Helmholtz equation with variable coefficients](https://arxiv.org/abs/1905.08917)”, arXiv:1905.08917 (2019).
 
