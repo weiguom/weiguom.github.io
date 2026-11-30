@@ -28,8 +28,3 @@ Research Interests
 - High order numerical methods for hyperbolic conservation laws and Hamilton-Jacobi equations.
 - High order semi-Lagrangian methods and their applications in kinetic simulations, computational fluid dynamics, and atmospheric modelings.
 
-Awards and Honors
-======
-- Friends of NSM Graduate Fellowship, University of Houston (2013).
-- Scholarship for Excellent Master Graduates, Nanjing University (2008).
-
