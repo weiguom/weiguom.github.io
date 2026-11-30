@@ -9,19 +9,49 @@ author_profile: true
 
 ## Publications/Preprints
 
-31\. S.L. Heenatigala and W. Guo, "A charge-conserving low-rank tensor method for the Vlasov–Maxwell system", preprint.
-	
-30\. W. Guo and J.-M. Qiu, "An energy-conserving low-rank tensor method for the Vlasov-Poisson system", preprint.
-	
-29\. W. Guo and J.-M. Qiu, "A conservative low-rank tensor method for the Vlasov dynamics", preprint.
+47\. Y. Liu, W. Guo, Y. Jiang, and Z. Sun, “[A limiter-based approach to construct high-order fully-discrete entropy stable explicit DG schemes for hyperbolic conservation laws](https://arxiv.org/abs/2603.27478)”, arXiv:2603.27478 (2026).
 
-	
-28\. W. Guo, "A sparse grid discontinuous Galerkin method for the high-dimensional Helmholtz equation with variable coefficients",
-preprint.
+46\. Y. Chen, Y. Chen, W. Guo, and X. Zhong, “[Unlearning Noise in PINNs: A Selective Pruning Framework for PDE Inverse Problems](https://arxiv.org/abs/2602.19967)”, arXiv:2602.19967 (2026).
+
+45\. Y. Liu, W. Guo, Y. Jiang, and M. Zhang, “[Structure-preserving nodal DG method for Euler equations with gravity II: general equilibrium states](https://arxiv.org/abs/2507.21948)”, arXiv:2507.21948 (2025).
+
+44\. S. L. Heenatigala and W. Guo, “A Local Macroscopic Conservative (LoMaC) low rank tensor method for the Vlasov–Maxwell system”, preprint.
+
+43\. W. Guo, “[A sparse grid discontinuous Galerkin method for the high-dimensional Helmholtz equation with variable coefficients](https://arxiv.org/abs/1905.08917)”, arXiv:1905.08917 (2019).
+
+42\. W. Guo and Z. Peng, “[Highly Efficient Rank-Adaptive Sweep-based SI-DSA for the Radiative Transfer Equation via Mild Space Augmentation](https://arxiv.org/abs/2603.25233)”, accepted by *SIAM Journal on Scientific Computing* (2026).
+
+41\. W. Guo and Z. Peng, “[An inexact low-rank source iteration for steady-state radiative transfer equation with diffusion synthetic acceleration](https://doi.org/10.1016/j.jcp.2026.115427)”, *Journal of Computational Physics*, v569 (2027), 115427.
+
+40\. Y. Chen, W. Guo, Q. Tang, and X. Zhong, “[Reduced-Order Modeling of Hamiltonian Dynamics Based on Symplectic Neural Networks](https://doi.org/10.1137/25M1791238)”, *SIAM Journal on Scientific Computing*, v48 (2026), pp. C1244–C1272.
+
+39\. Y. Chen, S. Das, W. Guo, and X. Zhong, “[Physics-informed machine learning for reconstruction of dynamical systems with invariant measure score matching](https://doi.org/10.1016/j.physd.2026.135326)”, *Physica D: Nonlinear Phenomena*, v496 (2026), 135326.
+
+38\. W. A. Sands, W. Guo, J.-M. Qiu, and T. Xiong, “[High-Order Adaptive Rank Integrators for Multiscale Linear Kinetic Transport Equations in the Hierarchical Tucker Format](https://doi.org/10.1137/24M1672870)”, *SIAM Journal on Scientific Computing*, v47 (2025).
+
+37\. Y. Liu, W. Guo, Y. Jiang, and M. Zhang, “[A globally divergence-free entropy stable nodal DG method for conservative ideal MHD equations](https://www.sciencedirect.com/science/article/pii/S0021999125006643)”, *Journal of Computational Physics*, v543 (2025).
+
+36\. Y. Liu, W. Guo, Y. Jiang, and M. Zhang, “[Structure-preserving nodal DG method for the Euler equations with gravity: well-balanced, entropy stable, and positivity preserving](https://www.sciencedirect.com/science/article/pii/S002199912500378X)”, *Journal of Computational Physics*, v537 (2025).
+
+35\. Y. Liu, W. Guo, Y. Jiang, and M. Zhang, “[Non-oscillatory entropy stable DG schemes for hyperbolic conservation law](https://www.sciencedirect.com/science/article/abs/pii/S0021999125002098)”, *Journal of Computational Physics*, v531 (2025).
+
+34\. Y. Chen, W. Guo, and X. Zhong, “[Conservative semi-Lagrangian finite difference scheme for transport simulations using graph neural networks](https://doi.org/10.1016/j.jcp.2025.113768)”, *Journal of Computational Physics*, v526 (2025), 113768.
+
+33\. Y. Chen, W. Guo, and X. Zhong, “[A Multifidelity Machine Learning Based Semi-Lagrangian Finite Volume Scheme for Linear Transport Equations and the Nonlinear Vlasov–Poisson System](https://doi.org/10.1137/23M1598039)”, *Multiscale Modeling & Simulation*, v22 (2024).
+
+32\. W. Guo and J.-M. Qiu, “[A Local Macroscopic Conservative (LoMaC) Low Rank Tensor Method for the Vlasov Dynamics](https://doi.org/10.1007/s10915-024-02684-1)”, *Journal of Scientific Computing*, v101 (2024), 61.
+
+31\. W. Guo and J.-M. Qiu, “[A Conservative Low Rank Tensor Method for the Vlasov Dynamics](https://doi.org/10.1137/22M1473960)”, *SIAM Journal on Scientific Computing*, v46 (2024), pp. A232–A263.
+
+30\. J. Huang, W. Guo, and Y. Cheng, “[Adaptive Sparse Grid Discontinuous Galerkin Method: Review and Software Implementation](https://doi.org/10.1007/s42967-023-00268-8)”, *Communications on Applied Mathematics and Computation*, v6 (2024), pp. 501–532.
+
+29\. W. Guo, J. F. Ema, and J.-M. Qiu, “[A Local Macroscopic Conservative (LoMaC) Low Rank Tensor Method with the Discontinuous Galerkin Method for the Vlasov Dynamics](https://doi.org/10.1007/s42967-023-00277-7)”, *Communications on Applied Mathematics and Computation*, v6 (2024), pp. 550–575.
+
+28\. Y. Chen, W. Guo, and X. Zhong, “[A learned conservative semi-Lagrangian finite volume scheme for transport simulations](https://doi.org/10.1016/j.jcp.2023.112329)”, *Journal of Computational Physics*, v490 (2023), 112329.
 
 27\. W. Guo and J.-M. Qiu, “[A low rank tensor representation of linear transport and nonlinear Vlasov solutions and their associated flow maps](https://www.sciencedirect.com/science/article/pii/S0021999122001516)”, Journal of Computational Physics, v458 (2022).
 
-26\. X. Cai, W. Guo, and J.-M. Qiu, "[Comparison of semi-Lagrangian discontinuous Galerkin schemes for linear and nonlinear transport simulations](https://link-springer-com.lib-e2.lib.ttu.edu/article/10.1007/s42967-020-00088-0)", v4 (2022), pp.3–-33.
+26\. X. Cai, W. Guo, and J.-M. Qiu, “[Comparison of semi-Lagrangian discontinuous Galerkin schemes for linear and nonlinear transport simulations](https://doi.org/10.1007/s42967-020-00088-0)”, *Communications on Applied Mathematics and Computation*, v4 (2022), pp. 3–33.
 
 
 25\. W. Guo, J. Huang, Z. Tao, and Y. Cheng. "[An adaptive sparse grid local discontinuous Galerkin method for Hamilton-Jacobi equations in high dimensions](https://www.sciencedirect.com/science/article/pii/S0021999121001893)", *Journal of Computational Physics*, v436 (2021), 110294.
