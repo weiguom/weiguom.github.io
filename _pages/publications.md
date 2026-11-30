@@ -9,6 +9,10 @@ author_profile: true
 
 ## Publications/Preprints
 
+49\. C. Han, L. Einkemmer, W. Guo, and Z. Peng, “[Low-rank SI-DSA and GMRES-DSA for Radiative Transfer Equation with Adaptive Accuracy Control](https://arxiv.org/abs/2610.07653)”, arXiv:2610.07653 (2026).
+
+48\. A. Nelson, W. Guo, and P. Guthrey, “[A Local Macroscopic Conservative Low-Rank Discontinuous Galerkin Method for the Vlasov-Poisson Equation with Dougherty-Fokker-Planck Collisions](https://arxiv.org/abs/2607.19264)”, arXiv:2607.19264 (2026).
+
 47\. Y. Liu, W. Guo, Y. Jiang, and Z. Sun, “[A limiter-based approach to construct high-order fully-discrete entropy stable explicit DG schemes for hyperbolic conservation laws](https://arxiv.org/abs/2603.27478)”, arXiv:2603.27478 (2026).
 
 46\. Y. Chen, Y. Chen, W. Guo, and X. Zhong, “[Unlearning Noise in PINNs: A Selective Pruning Framework for PDE Inverse Problems](https://arxiv.org/abs/2602.19967)”, arXiv:2602.19967 (2026).
@@ -23,7 +27,7 @@ author_profile: true
 
 41\. W. Guo and Z. Peng, “[An inexact low-rank source iteration for steady-state radiative transfer equation with diffusion synthetic acceleration](https://doi.org/10.1016/j.jcp.2026.115427)”, *Journal of Computational Physics*, v569 (2027), 115427.
 
-40\. Y. Chen, W. Guo, Q. Tang, and X. Zhong, “[Reduced-Order Modeling of Hamiltonian Dynamics Based on Symplectic Neural Networks](https://doi.org/10.1137/25M1791238)”, *SIAM Journal on Scientific Computing*, v48 (2026), pp. C1244–C1272.
+40\. Y. Chen, W. Guo, Q. Tang, and X. Zhong, “[Reduced-Order Modeling of Hamiltonian Dynamics Based on Symplectic Neural Networks](https://doi.org/10.1137/25M1791238)”, *SIAM Journal on Scientific Computing*, v48, no. 5 (2026), pp. C1244–C1272.
 
 39\. Y. Chen, S. Das, W. Guo, and X. Zhong, “[Physics-informed machine learning for reconstruction of dynamical systems with invariant measure score matching](https://doi.org/10.1016/j.physd.2026.135326)”, *Physica D: Nonlinear Phenomena*, v496 (2026), 135326.
 
