@@ -9,6 +9,8 @@ author_profile: true
 
 ## Publications/Preprints
 
+50\. S. Shang, W. Guo, and Z. Peng, “[Incremental Tensor-Train Compression from Streaming TT-Formatted Data with Applications to Reduced-Order Modeling of Linear Kinetic Equations](https://arxiv.org/abs/2606.26900)”, arXiv:2606.26900 (2026).
+
 49\. C. Han, L. Einkemmer, W. Guo, and Z. Peng, “[Low-rank SI-DSA and GMRES-DSA for Radiative Transfer Equation with Adaptive Accuracy Control](https://arxiv.org/abs/2610.07653)”, arXiv:2610.07653 (2026).
 
 48\. A. Nelson, W. Guo, and P. Guthrey, “[A Local Macroscopic Conservative Low-Rank Discontinuous Galerkin Method for the Vlasov-Poisson Equation with Dougherty-Fokker-Planck Collisions](https://arxiv.org/abs/2607.19264)”, arXiv:2607.19264 (2026).
