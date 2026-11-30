@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am currently an assistant professor in [the Department of Mathematics and Statistics](https://www.depts.ttu.edu/math/) at [Texas Tech University](https://www.ttu.edu/).
+I am an associate professor in [the Department of Mathematics and Statistics](https://www.depts.ttu.edu/math/) at [Texas Tech University](https://www.ttu.edu/).
 
 Education
 ======
@@ -18,7 +18,8 @@ Education
 
 Professional Experience
 ======
-- Assistant professor, Texas Tech University (Sept. 2017 – present).
+- Associate professor, Texas Tech University (Sept. 2023 – present).
+- Assistant professor, Texas Tech University (Sept. 2017 – Aug. 2023).
 - Visiting research associate, Michigan State University (Aug. 2014 – Aug. 2017). <br>
   Mentor: [Prof. Andrew J. Christlieb](http://www.the-christlieb-group.org/)
 
